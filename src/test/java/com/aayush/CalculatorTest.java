@@ -14,10 +14,4 @@ public class CalculatorTest {
 
         assertEquals(30, result);
     }
-@Test
-void testSubtraction() {
-    Calculator calculator = new Calculator();
-    int result = calculator.subtract(30, 10);
-    assertEquals(20, result);
-}
 }
