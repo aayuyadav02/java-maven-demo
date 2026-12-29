@@ -7,6 +7,6 @@ public class App {
         System.out.println("I am learning DevOps.");
         System.out.println("Login feature is under development!");
         System.out.println("Main branch updated!");
-        System.out.println("Payment feature is under development!");
+        System.out.println("Payment feature is ready!");
     }
 }
